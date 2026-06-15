@@ -1,0 +1,46 @@
+[
+  {
+    "screenId": "10f048581ef944f99e154c98e04f0355",
+    "title": "Empty and Error Recovery - RecoveryStack Probe",
+    "htmlFile": "10f048581ef944f99e154c98e04f0355.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2U0ZGVlNTljZTBiMzRlNzRiYjNmYzIyMGVlZTAxYjVmEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDU3MTM2MDkwNzExMjQxMjA2Ng&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverystack-probe-119b27c4/stitch/10f048581ef944f99e154c98e04f0355.html",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  },
+  {
+    "screenId": "a8384e62d0af4097bf44b761e3cab9f1",
+    "title": "Item Editor - RecoveryStack Probe",
+    "htmlFile": "a8384e62d0af4097bf44b761e3cab9f1.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2VhYjcxZWY5ZmNkNzRiMzY5NDc0MWIxZGM0MDc2NTgxEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDU3MTM2MDkwNzExMjQxMjA2Ng&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverystack-probe-119b27c4/stitch/a8384e62d0af4097bf44b761e3cab9f1.html",
+    "surfaceIds": [
+      "SURF_ITEM_EDITOR"
+    ]
+  },
+  {
+    "screenId": "37b5fdbfd70b4e8c8c3302161866446e",
+    "title": "Insights - RecoveryStack Probe",
+    "htmlFile": "37b5fdbfd70b4e8c8c3302161866446e.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2M4NTBhMWU4MDU5OTQ5YmI5ZDdjYmFlODYzMjQyMDcyEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDU3MTM2MDkwNzExMjQxMjA2Ng&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverystack-probe-119b27c4/stitch/37b5fdbfd70b4e8c8c3302161866446e.html",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "b26b41b806f54f6e90f9a5dcb88459d9",
+    "title": "Item Operations - RecoveryStack Probe",
+    "htmlFile": "b26b41b806f54f6e90f9a5dcb88459d9.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzdhNmM4NzEzMjg3MjQ3ZmNhM2JiYTZlNjQzNTBmYTMwEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDU3MTM2MDkwNzExMjQxMjA2Ng&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/recoverystack-probe-119b27c4/stitch/b26b41b806f54f6e90f9a5dcb88459d9.html",
+    "surfaceIds": [
+      "SURF_ITEM_OPERATIONS"
+    ]
+  }
+]

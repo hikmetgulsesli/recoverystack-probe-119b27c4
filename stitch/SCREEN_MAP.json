@@ -1,0 +1,38 @@
+[
+  {
+    "screenId": "10f048581ef944f99e154c98e04f0355",
+    "name": "Empty and Error Recovery - RecoveryStack Probe",
+    "type": "error",
+    "description": "Empty and Error Recovery - RecoveryStack Probe screen",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  },
+  {
+    "screenId": "a8384e62d0af4097bf44b761e3cab9f1",
+    "name": "Item Editor - RecoveryStack Probe",
+    "type": "form",
+    "description": "Item Editor - RecoveryStack Probe screen",
+    "surfaceIds": [
+      "SURF_ITEM_EDITOR"
+    ]
+  },
+  {
+    "screenId": "37b5fdbfd70b4e8c8c3302161866446e",
+    "name": "Insights - RecoveryStack Probe",
+    "type": "app-screen",
+    "description": "Insights - RecoveryStack Probe screen",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "b26b41b806f54f6e90f9a5dcb88459d9",
+    "name": "Item Operations - RecoveryStack Probe",
+    "type": "app-screen",
+    "description": "Item Operations - RecoveryStack Probe screen",
+    "surfaceIds": [
+      "SURF_ITEM_OPERATIONS"
+    ]
+  }
+]
